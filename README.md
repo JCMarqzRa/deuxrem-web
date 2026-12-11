@@ -1,13 +1,12 @@
-# Deuxrem Web
-Prototipo estático. Abre index.html o ejecuta `python3 -m http.server 8000` y visita http://localhost:8000.
+# Deuxrem Web | Sitio web oficial
 
-## GitHub Pages
-Sube el contenido de esta carpeta a la raíz de un repositorio. En Settings > Pages selecciona Deploy from a branch, main, / (root).
+Sitio web oficial de Deuxrem.
 
-## Personalización
-- index.html: textos y estructura.
-- css/styles.css: diseño y colores.
-- js/main.js: productos, precios, filtros y cotizador.
-- img/: ilustraciones SVG originales de demostración; sustituir por fotografías reales y ajustar las rutas.
+## Sitio web
 
-Los precios son referenciales y no están verificados. El formulario solo prepara un mensaje local; no envía datos. No hay pagos, cuentas ni sistema de membresías. Añadir contacto oficial, condiciones y aviso de privacidad antes de publicar comercialmente.
+https://jcmarqzra.github.io/deuxrem-web/
+
+## Redes sociales
+- Tiktok: https://www.tiktok.com/@deuxrem10
+- Instagram: https://www.instagram.com/deuxrem/?r=nametag
+- Facebook: https://www.facebook.com/people/Deuxrem/100071648569444/?device_id=4df5d55a-7358-408a-a94f-60f8e7651ef4&__nodl
