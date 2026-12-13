@@ -326,3 +326,24 @@ $('#year').textContent = new Date().getFullYear();
 // Generar el catálogo al cargar la página.
 
 render();
+
+
+// 13. CAMBIOS EN LOGOTIPOS 
+
+const header = document.getElementById("site-header");
+
+function updateHeader() {
+
+    if (window.scrollY > 30) {
+        header.classList.add("scrolled");
+    } else {
+        header.classList.remove("scrolled");
+    }
+
+}
+
+window.addEventListener("scroll", updateHeader, {
+    passive: true
+});
+
+updateHeader();
