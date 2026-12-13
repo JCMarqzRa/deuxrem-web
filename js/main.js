@@ -226,20 +226,6 @@ document.addEventListener('click', e => {
 
     }
 
-
-    // Cerrar el menú al seleccionar un enlace.
-
-    if (e.target.closest('#links a')) {
-
-        $('#links').classList.remove('open');
-
-        $('#menu').setAttribute(
-            'aria-expanded',
-            'false'
-        );
-
-    }
-
 });
 
 
@@ -248,19 +234,7 @@ document.addEventListener('click', e => {
 $('#search').addEventListener('input', render);
 
 
-// 9. MENÚ DE NAVEGACIÓN MÓVIL
-
-$('#menu').addEventListener('click', () => {
-
-    $('#menu').setAttribute(
-        'aria-expanded',
-        String($('#links').classList.toggle('open'))
-    );
-
-});
-
-
-// 10. FORMULARIO DE COTIZACIÓN
+// 9. FORMULARIO DE COTIZACIÓN
 
 $('#quote').addEventListener('submit', e => {
 
@@ -291,7 +265,7 @@ $('#quote').addEventListener('submit', e => {
 });
 
 
-// 11. COPIAR COTIZACIÓN AL PORTAPAPELES
+// 10. COPIAR COTIZACIÓN AL PORTAPAPELES
 
 $('#copy').addEventListener('click', async () => {
 
@@ -316,28 +290,9 @@ $('#copy').addEventListener('click', async () => {
 });
 
 
-// 12. INICIALIZACIÓN DE LA PÁGINA
+// 11. INICIALIZACIÓN DE LA PÁGINA
 
 // Generar el catálogo al cargar la página.
 
 render();
 
-
-// 13. CAMBIOS EN LOGOTIPOS 
-
-const siteHeader = document.querySelector(".site-header");
-
-function updateHeader() {
-    
-    siteHeader.classList.toggle(
-	"scrolled",
-	window.scrollY > 5
-    );
-
-}
-
-window.addEventListener("scroll", updateHeader, {
-    passive: true
-});
-
-updateHeader();

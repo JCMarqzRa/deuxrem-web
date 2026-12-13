@@ -1,4 +1,11 @@
-// 1. CARGAR COMPONENTES HTML
+import { initHeader } from './header.js';
+
+// 1. RUTA PRINCIPAL DEL PROYECTO
+
+const root = new URL('../', import.meta.url);
+
+
+// 2. CARGAR COMPONENTES HTML
 
 async function loadComponent(id, path) {
 
@@ -8,13 +15,31 @@ async function loadComponent(id, path) {
 
     try {
 
-        const response = await fetch(path);
+        const response = await fetch(new URL(path, root));
 
         if (!response.ok) {
             throw new Error(`Error al cargar ${path}`);
         }
 
         container.innerHTML = await response.text();
+
+
+        // Configurar las rutas de los enlaces.
+
+        container.querySelectorAll('[data-href]').forEach(link => {
+
+            link.href = new URL(link.dataset.href, root).href;
+
+        });
+
+
+        // Configurar las rutas de las imágenes.
+
+        container.querySelectorAll('[data-src]').forEach(img => {
+
+            img.src = new URL(img.dataset.src, root).href;
+
+        });
 
     } catch (error) {
 
@@ -25,7 +50,21 @@ async function loadComponent(id, path) {
 }
 
 
-// 2. CARGAR FOOTER
+// 3. CARGAR HEADER
+
+async function loadHeader() {
+
+    await loadComponent(
+        'header-container',
+        'components/header.html'
+    );
+
+    initHeader();
+
+}
+
+
+// 4. CARGAR FOOTER
 
 async function loadFooter() {
 
@@ -33,6 +72,7 @@ async function loadFooter() {
         'footer-container',
         'components/footer.html'
     );
+
 
     // Actualizar automáticamente el año.
 
@@ -43,6 +83,7 @@ async function loadFooter() {
         year.textContent = new Date().getFullYear();
 
     }
+
 
     // Formulario de noticias.
 
@@ -66,6 +107,12 @@ async function loadFooter() {
 }
 
 
-// 3. INICIALIZACIÓN
+// 5. INICIALIZACIÓN
 
-loadFooter();
+await Promise.all([
+
+    loadHeader(),
+
+    loadFooter()
+
+]);
