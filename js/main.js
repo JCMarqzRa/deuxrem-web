@@ -1,3 +1,5 @@
+import { products } from './products.js';
+
 // 1. DIVISIONES
 
 // Nombre, descripción, fondo, texto, imagen y categoría.
@@ -35,23 +37,6 @@ const divisions = [
         'digital',
         'Digital'
     ]
-];
-
-
-// 2. PRODUCTOS Y SERVICIOS
-
-// Nombre, categoría, precio e imagen.
-// Los precios son de demostración.
-// null indica que se debe solicitar una cotización.
-
-const products = [
-    ['Taza clásica',       'Personalización', 55,   'mug'],
-    ['Tarjetas estándar',  'Impresión',        255,  'cards'],
-    ['Playera oversize',   'Textiles',         280,  'shirt'],
-    ['Termo-taza',         'Personalización', 230,  'tumbler'],
-    ['Bolsa de tela',      'Textiles',         75,   'bag'],
-    ['Sudadera',           'Textiles',         410,  'hoodie'],
-    ['Diseño web',         'Digital',          null, 'digital']
 ];
 
 
@@ -295,4 +280,3 @@ $('#copy').addEventListener('click', async () => {
 // Generar el catálogo al cargar la página.
 
 render();
-

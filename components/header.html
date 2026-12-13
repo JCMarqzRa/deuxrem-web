@@ -15,14 +15,32 @@
 				<a data-href="index.html#star">STAR</a>
 				<a data-href="index.html#contacto">Contacto</a>
 			</nav>
-			<a data-href="index.html#catalogo" class="search-link" aria-label="Buscar">
+			<button type="button" id="search-toggle" class="search-link" aria-label="Abrir búsqueda" aria-controls="header-search" aria-expanded="false">
 				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
 					<circle cx="10.5" cy="10.5" r="6.5"/>
 					<path d="m16 16 5 5"/>
 				</svg>
-			</a>
+			</button>
 			<button type="button" aria-controls="links" aria-expanded="false" id="menu" aria-label="Abrir menú">
 				☰
 			</button>
 		</div>
+		<section id="header-search" class="header-search" aria-label="Buscar productos" hidden>
+			<div class="header-search-inner">
+				<div class="header-search-bar" role="search">
+					<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<circle cx="10.5" cy="10.5" r="6.5"/>
+						<path d="m16 16 5 5"/>
+					</svg>
+					<input id="header-search-input" type="search" placeholder="Buscar productos…" aria-label="Buscar productos" aria-controls="header-search-results" autocomplete="off">
+					<button type="button" id="header-search-close" class="header-search-close" aria-label="Cerrar búsqueda">
+						<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+							<path d="m6 6 12 12M18 6 6 18"/>
+						</svg>
+					</button>
+				</div>
+				<p id="header-search-status" class="header-search-status" role="status">Escribe para buscar productos.</p>
+				<div id="header-search-results" class="header-search-results"></div>
+			</div>
+		</section>
 	</header>
