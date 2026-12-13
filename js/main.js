@@ -337,7 +337,7 @@ function updateHeader() {
     siteHeader.classList.toggle(
 	"scrolled",
 	window.scrollY > 5
-    =;
+    );
 
 }
 

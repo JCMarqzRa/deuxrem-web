@@ -70,7 +70,15 @@ header {
         box-shadow 0.3s ease;
 }
 
-.nav-container,
+header .nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    gap: 24px;
+}
 
 
 /* Configuración de los logotipos */
@@ -96,7 +104,7 @@ header {
     object-fit: contain;
     transform: translateY(-50%);
 
-    transition: opacity 0.3s ease;
+    transition: none;
 }
 
 .logo-white {
@@ -110,6 +118,7 @@ header {
 /* Fondo blanco */
 
 header.scrolled,
+header:has(#links.open),
 header:hover,
 header:focus-within {
     background-color: white;
@@ -121,12 +130,14 @@ header:focus-within {
 /* Intercambio de logotipos */
 
 header.scrolled .logo-white,
+header:has(#links.open) .logo-white,
 header:hover .logo-white,
 header:focus-within .logo-white {
     opacity: 0;
 }
 
 header.scrolled .logo-dark,
+header:has(#links.open) .logo-dark,
 header:hover .logo-dark,
 header:focus-within .logo-dark {
     opacity: 1;
@@ -565,7 +576,7 @@ footer small {
 
     /* Navegación móvil */
 
-    .nav, .nav-container {
+    header .nav {
         padding: 0 16px;
         height: 76px;
         gap: 12px;
