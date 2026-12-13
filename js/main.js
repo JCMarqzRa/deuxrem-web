@@ -8,34 +8,38 @@ const divisions = [
     [
         'Print',
         'Las ideas también se tocan.',
-        '#e9e5db',
-        '#222',
+        '#E7F8FC',
+        'var(--blue)',
         'cards',
-        'Impresión'
+        'Impresión',
+        'var(--cyan)'
     ],
     [
         'Custom',
         'Hazlo tuyo.',
-        '#e1eaf2',
-        '#222',
+        '#FCEBF5',
+        'var(--blue)',
         'mug',
-        'Personalización'
+        'Personalización',
+        'var(--magenta)'
     ],
     [
         'Wear',
         'Viste tus ideas.',
-        '#d8dfce',
-        '#222',
+        '#FFFBE0',
+        'var(--blue)',
         'shirt',
-        'Textiles'
+        'Textiles',
+        'var(--print-yellow)'
     ],
     [
         'Digital',
         'Conecta con el mundo.',
-        '#17243a',
+        'var(--blue)',
         '#fff',
         'digital',
-        'Digital'
+        'Digital',
+        'var(--yellow)'
     ]
 ];
 
@@ -55,10 +59,10 @@ const money = new Intl.NumberFormat('es-MX', {
 // 4. GENERACIÓN DE LAS DIVISIONES
 
 $('#division-grid').innerHTML = divisions.map(
-    ([name, desc, bg, fg, img, cat]) => `
+    ([name, desc, bg, fg, img, cat, accent]) => `
 
         <a class="division"
-           style="background:${bg}; color:${fg}"
+           style="background:${bg}; color:${fg}; --division-accent:${accent}"
            href="#catalogo"
            data-category="${cat}">
 
