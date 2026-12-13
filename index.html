@@ -10,9 +10,9 @@
 	<script src="js/main.js" defer></script>
 </head>
 <body>
-	<header>
-		<nav class="nav">
-			<a href="index.html" class="brand">
+	<header class="site-header" id="site-header">
+		<div class="nav">
+			<a href="./index.html" class="brand">
 				<img src="img/Logos/logo-white.webp"
 				     class="brand-logo logo-white"
 				     alt="Deuxrem Publicidad">
@@ -20,15 +20,23 @@
 				     class="brand-logo logo-black"
 				     alt="Deuxrem Publicidad">
 			</a>
-			<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Abrir menú">☰</button>
-			<div id="links">
+			<nav id="links" class="nav-menu">
 				<a href="#divisiones">Explorar</a>
 				<a href="#catalogo">Tienda</a>
-				<a href="#studio">Studio</a>
+				<a href="#studio">Studio></a>
 				<a href="#star">STAR</a>
 				<a href="#contacto">Contacto</a>
-			</div>
-			<a class="search-link" href="#catalogo" aria-label="Buscar productos">⌕</a></nav>
+			</nav>
+			<a href="#tienda" class="search-link" aria-label="Buscar">
+				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+					<circle cx="10.5" cy="10.5" r="6.5"/>
+					<path d="m16 16 5 5"/>
+				</svg>
+			</a>
+			<button id="menu" aria-label="Abrir menú">
+				☰
+			</button>
+		</div>
 	</header>
 	<main id="inicio">
 		<section class="hero">

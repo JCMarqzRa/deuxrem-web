@@ -330,15 +330,14 @@ render();
 
 // 13. CAMBIOS EN LOGOTIPOS 
 
-const header = document.getElementById("site-header");
+const siteHeader = document.querySelector(".site-header");
 
 function updateHeader() {
-
-    if (window.scrollY > 30) {
-        header.classList.add("scrolled");
-    } else {
-        header.classList.remove("scrolled");
-    }
+    
+    siteHeader.classList.toggle(
+	"scrolled",
+	window.scrollY > 5
+    =;
 
 }
 
