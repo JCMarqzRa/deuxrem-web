@@ -318,11 +318,6 @@ $('#copy').addEventListener('click', async () => {
 
 // 12. INICIALIZACIÓN DE LA PÁGINA
 
-// Actualizar automáticamente el año del footer.
-
-$('#year').textContent = new Date().getFullYear();
-
-
 // Generar el catálogo al cargar la página.
 
 render();
