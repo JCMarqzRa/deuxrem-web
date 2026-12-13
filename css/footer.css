@@ -141,6 +141,8 @@
 
 .footer-bottom {
     display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
     align-items: center;
     justify-content: space-between;
 
@@ -167,6 +169,35 @@
 
 
 /* Derechos reservados */
+
+.footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.footer-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: #b5b5b5;
+    border-radius: 6px;
+    transition: color 0.2s ease;
+}
+
+.footer-social a:hover,
+.footer-social a:focus-visible {
+    color: #ffffff;
+}
+
+.footer-social svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
 
 .footer-copyright {
     margin-top: 30px;
@@ -226,4 +257,3 @@
     }
 
 }
-
